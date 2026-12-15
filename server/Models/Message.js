@@ -1,6 +1,5 @@
 import mongoose from "mongoose";
 
-// Collection 3: messages (Activity 7 - Post Message pattern)
 // When a user clicks "Contact me" on an item, a message is saved here so the item's
 // owner can read it on the "My Items" page. No real email is sent: this is an internal
 // message stored in MongoDB.
