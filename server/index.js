@@ -240,7 +240,7 @@ app.delete("/deleteItem/:id", async (req, res) => {
   }
 });
 
-//-----MESSAGES (Activity 7 - Post Message pattern)-----
+//-----MESSAGES -----
 // A user clicks "Contact me" on an item: the message is saved here so the item's owner
 // can read it on the "My Items" page. No real email is sent.
 // POST: save a new contact message about an item

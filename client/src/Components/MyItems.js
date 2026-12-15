@@ -10,7 +10,7 @@ import ItemCard from "./ItemCard";
 
 // Items posted by the logged-in user, with Edit and Delete buttons.
 // Under each item the owner also sees the contact messages other users sent them
-// through the "Contact me" button on the item details page (Activity 7 - Post Message).
+// through the "Contact me" button on the item details page 
 const MyItems = () => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
