@@ -1,0 +1,140 @@
+[
+  {
+    "title": "Black iPhone 13",
+    "desc": "Black case with a cracked corner.",
+    "category": "Electronics",
+    "status": "Lost",
+    "location": "Library, 2nd Floor",
+    "lat": 24.7462,
+    "lng": 56.4648,
+    "date": {
+      "$date": "2026-12-02T00:00:00.000Z"
+    },
+    "time": "14:30",
+    "marks": "Cracked corner; lock screen shows a mountain photo.",
+    "contact": "student@university.edu",
+    "held": "",
+    "resolved": false,
+    "email": "student@university.edu",
+    "reportedBy": "Demo Student",
+    "createdAt": {
+      "$date": "2026-12-02T15:10:00.000Z"
+    },
+    "address": "Shinas, Al Batinah North Governorate, Oman"
+  },
+  {
+    "title": "Student ID Card",
+    "desc": "Engineering student, name starts with M.",
+    "category": "Documents",
+    "status": "Found",
+    "location": "Cafeteria Entrance",
+    "lat": 24.7451,
+    "lng": 56.4659,
+    "date": {
+      "$date": "2026-12-01T00:00:00.000Z"
+    },
+    "time": "11:15",
+    "marks": "Engineering faculty card with photo.",
+    "contact": "sara@university.edu",
+    "held": "Campus Security Office",
+    "resolved": false,
+    "email": "sara@university.edu",
+    "reportedBy": "Sara Al-Harthy",
+    "createdAt": {
+      "$date": "2026-12-01T11:40:00.000Z"
+    },
+    "address": "Shinas, Al Batinah North Governorate, Oman"
+  },
+  {
+    "title": "Car Keys (Toyota)",
+    "desc": "Silver key with a red keychain.",
+    "category": "Keys",
+    "status": "Found",
+    "location": "Parking Lot B",
+    "lat": 24.7474,
+    "lng": 56.4667,
+    "date": {
+      "$date": "2026-11-30T00:00:00.000Z"
+    },
+    "time": "17:40",
+    "marks": "Red keychain with a small bottle opener.",
+    "contact": "student@university.edu",
+    "held": "Parking Office, Lot B booth",
+    "resolved": false,
+    "email": "student@university.edu",
+    "reportedBy": "Demo Student",
+    "createdAt": {
+      "$date": "2026-11-30T18:05:00.000Z"
+    },
+    "address": "Shinas, Al Batinah North Governorate, Oman"
+  },
+  {
+    "title": "Brown Leather Wallet",
+    "desc": "Contains some cards and cash.",
+    "category": "Wallet",
+    "status": "Lost",
+    "location": "Science Building, Room 204",
+    "lat": 24.7443,
+    "lng": 56.4641,
+    "date": {
+      "$date": "2026-11-29T00:00:00.000Z"
+    },
+    "time": "09:05",
+    "marks": "Contains a student ID and a blue library card.",
+    "contact": "student@university.edu",
+    "held": "",
+    "resolved": false,
+    "email": "student@university.edu",
+    "reportedBy": "Demo Student",
+    "createdAt": {
+      "$date": "2026-11-29T09:30:00.000Z"
+    },
+    "address": "Shinas, Al Batinah North Governorate, Oman"
+  },
+  {
+    "title": "Blue Water Bottle",
+    "desc": "Steel bottle with a university sticker.",
+    "category": "Other",
+    "status": "Lost",
+    "location": "Sports Hall",
+    "lat": 24.7436,
+    "lng": 56.4672,
+    "date": {
+      "$date": "2026-12-03T00:00:00.000Z"
+    },
+    "time": "16:20",
+    "marks": "Dent near the bottom.",
+    "contact": "ahmed@university.edu",
+    "held": "",
+    "resolved": false,
+    "email": "ahmed@university.edu",
+    "reportedBy": "Ahmed Al-Balushi",
+    "createdAt": {
+      "$date": "2026-12-03T16:45:00.000Z"
+    },
+    "address": "Shinas, Al Batinah North Governorate, Oman"
+  },
+  {
+    "title": "Scientific Calculator",
+    "desc": "Casio calculator left on a desk.",
+    "category": "Electronics",
+    "status": "Found",
+    "location": "Lecture Hall 3",
+    "lat": 24.7458,
+    "lng": 56.4634,
+    "date": {
+      "$date": "2026-12-04T00:00:00.000Z"
+    },
+    "time": "12:10",
+    "marks": "Name written inside the cover.",
+    "contact": "khalid@university.edu",
+    "held": "Department Office",
+    "resolved": true,
+    "email": "khalid@university.edu",
+    "reportedBy": "Khalid Al-Rashdi",
+    "createdAt": {
+      "$date": "2026-12-04T12:30:00.000Z"
+    },
+    "address": "Shinas, Al Batinah North Governorate, Oman"
+  }
+]

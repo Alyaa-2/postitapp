@@ -1,0 +1,40 @@
+# Run everything with:   docker-compose up --build     (or: docker compose up --build)
+# Client -> http://localhost:3000      Server -> http://localhost:3001
+# The database is MongoDB Atlas (cloud). Its values are read from server/.env,
+# so no password is written in this file (this file is uploaded to GitHub).
+services:
+  client:
+    image: lostfound-client:latest      # fixed image name, used later for Docker Hub
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./client/.env                   # REACT_APP_CAMPUS_LAT, REACT_APP_CAMPUS_LNG ...
+    environment:
+      REACT_APP_SERVER_URL: http://localhost:3001   # base URL of the API (as REACT_APP_API_URL in the activity)
+    stdin_open: true                    # keeps the React dev server running inside Docker
+    depends_on:
+      - server
+    networks:
+      - app-network
+
+  server:
+    image: lostfound-server:latest
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    ports:
+      - "3001:3001"
+    env_file:
+      - ./server/.env                   # DB_USER, DB_PASSWORD, DB_CLUSTER, DB_NAME ...
+    environment:
+      PORT: 3001
+      CLIENT_URL: http://localhost:3000
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge

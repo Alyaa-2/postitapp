@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Demo Student",
+    "email": "student@university.edu",
+    "password": "$2b$10$ZYBFNFrppf1X65lR9/DJ4O.D.oCGTZh/Al6g/FnRLg6zhGTsNAK1C",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-01T08:00:00.000Z"
+    }
+  },
+  {
+    "name": "Sara Al-Harthy",
+    "email": "sara@university.edu",
+    "password": "$2b$10$cHRUG3A3FUKoB6dNSFAB7OHdd7ElttU3Ur0YzP30.ZemqKsG69TVe",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-02T09:30:00.000Z"
+    }
+  },
+  {
+    "name": "Ahmed Al-Balushi",
+    "email": "ahmed@university.edu",
+    "password": "$2b$10$h4NTiKt5BtEgBtOKOpN6webxNqK6WgE6NyLYelnBKIujQdL0GpQmG",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-03T10:15:00.000Z"
+    }
+  },
+  {
+    "name": "Khalid Al-Rashdi",
+    "email": "khalid@university.edu",
+    "password": "$2b$10$svsTFn1r9zQd6w4y1e7OvOtBy9jhfiAYvkkzXKFXMtDzwd3wqzybi",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-04T11:45:00.000Z"
+    }
+  },
+  {
+    "name": "Mariam Al-Said",
+    "email": "mariam@university.edu",
+    "password": "$2b$10$xQchG/9IlZiF/jB8LtiiM.OuiuxXUDAWIFGM.1EDjiwbixIh/h0GC",
+    "isActive": false,
+    "createdAt": {
+      "$date": "2026-11-05T13:20:00.000Z"
+    }
+  }
+]
